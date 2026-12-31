@@ -602,9 +602,9 @@ footer .f-note{color:var(--faint);font-size:.92rem;line-height:1.6;max-width:560
     clearTimeout(toastTimer);
     toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 3400);
   }
-  /* Public destination for every share: the Lunna Instagram, where the
-     game link lives in the bio. This brings followers back to the brand. */
-  var SHARE_URL = "https://www.instagram.com/misticalunna";
+  /* Public destination for every share: the game itself, so friends and
+     family land straight on the card/soul-number game. */
+  var SHARE_URL = "https://misticalunna.github.io/jogo/";
   function fullShareText(text){ return text + "\n" + SHARE_URL; }
   function copyShareText(text){
     var full = fullShareText(text);
